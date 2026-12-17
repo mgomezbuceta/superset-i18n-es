@@ -1,0 +1,49 @@
+name: Revisión automática
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Instalar dependencias
+        run: |
+          pip install -r requirements.txt
+          npm ci --prefix tools
+
+      - name: Revisión automática (estructura, glosario, restos en inglés y ortografía)
+        run: |
+          for po in versiones/*/es/LC_MESSAGES/messages.po; do
+            echo "== $po"
+            python3 scripts/revisar.py "$po"
+          done
+
+      - name: Prueba de inyección de errores (calibración de la revisión)
+        run: |
+          for po in versiones/*/es/LC_MESSAGES/messages.po; do
+            echo "== $po"
+            python3 scripts/probar_inyeccion.py "$po"
+          done
+
+      - name: Los ficheros compilados de dist/ corresponden al .po
+        run: |
+          for dir in versiones/*/; do
+            scripts/compilar.sh "$(basename "$dir")"
+          done
+          git diff --exit-code -- dist

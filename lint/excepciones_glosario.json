@@ -1,0 +1,23 @@
+{
+ "grupos": [
+  {
+   "motivo": "«Chart» forma parte del nombre del tipo de visualización y se traduce como «Diagrama» (Diagrama de Gantt)",
+   "msgids": [
+    "Gantt Chart",
+    "Gantt chart visualizes important events over a time span. Every data point displayed as a separate event along a horizontal line."
+   ]
+  },
+  {
+   "motivo": "«Report» es aquí un verbo («informar de un error»), no el sustantivo del glosario",
+   "msgids": [
+    "Report a bug"
+   ]
+  },
+  {
+   "motivo": "«Top N» se expresa como «los N valores principales»; equivale a la forma del glosario",
+   "msgids": [
+    "Metric to use for ordering Top N values"
+   ]
+  }
+ ]
+}

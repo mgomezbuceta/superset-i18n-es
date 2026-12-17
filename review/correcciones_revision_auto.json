@@ -1,0 +1,18 @@
+{
+ "%(report_type)s schedule frequency exceeding limit. Please configure a schedule with a minimum interval of %(minimum_interval)d minutes per execution.": "La frecuencia de programación de %(report_type)s supera el límite. Configura una programación con un intervalo mínimo de %(minimum_interval)d minutos por ejecución.",
+ "Report contents": "Contenido del informe",
+ "Select chart type": "Seleccionar tipo de gráfico",
+ "Sparkline": "Minigráfico",
+ "The time unit for each block. Should be a smaller unit than domain_granularity. Should be larger or equal to Time Grain": "La unidad de tiempo para cada bloque. Debe ser una unidad más pequeña que domain_granularity. Debe ser mayor o igual que la granularidad temporal.",
+ "is linked to %s charts that appear on %s dashboards and users have %s SQL Lab tabs using this database open. Are you sure you want to continue? Deleting the database will break those objects.": "está vinculada a %s gráficos que aparecen en %s paneles de control y los usuarios tienen %s pestañas de SQL Lab abiertas que utilizan esta base de datos. ¿Seguro que quieres continuar? Eliminar la base de datos dejará inutilizables esos objetos.",
+ "is linked to %s charts that appear on %s dashboards. Are you sure you want to continue? Deleting the dataset will break those objects.": "está vinculado a %s gráficos que aparecen en %s paneles de control. ¿Seguro que quieres continuar? Eliminar el conjunto de datos dejará inutilizables esos objetos.",
+ "Save dataset": "Guardar conjunto de datos",
+ "Select dashboards": "Seleccionar paneles de control",
+ "There was an issue fetching your dashboards: %s": "Se ha producido un problema al obtener tus paneles de control: %s",
+ "[ untitled dashboard ]": "[ panel de control sin título ]",
+ "[dashboard name]": "[nombre del panel de control]",
+ "[Missing Dataset]": "[Conjunto de datos no encontrado]",
+ "[Untitled]": "[Sin título]",
+ "Invalid metric object: %(metric)s": "Objeto de métrica no válido: %(metric)s",
+ "By value: use metric values as sorting key": "Por valor: utilizar los valores de la métrica como clave de ordenación"
+}
