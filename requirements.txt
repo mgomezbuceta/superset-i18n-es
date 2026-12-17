@@ -1,0 +1,2 @@
+# Dependencias de Python de los scripts (revisión, validación y compilación)
+babel==2.18.0

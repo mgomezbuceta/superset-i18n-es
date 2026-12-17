@@ -12,5 +12,9 @@
   "dependencies": {
     "po2json": "^0.4.5",
     "prettier": "^3.8.1"
+  },
+  "devDependencies": {
+    "dictionary-es": "^4.0.0",
+    "nspell": "^2.1.5"
   }
 }

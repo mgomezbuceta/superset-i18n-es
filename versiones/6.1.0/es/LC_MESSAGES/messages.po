@@ -251,9 +251,9 @@ msgid ""
 "schedule with a minimum interval of %(minimum_interval)d minutes per "
 "execution."
 msgstr ""
-"la frecuencia de %(report_type)s programación excede el límite. Configura"
-" una programación con un intervalo mínimo de %(minimum_interval)d minutos"
-" por ejecución."
+"La frecuencia de programación de %(report_type)s supera el límite. "
+"Configura una programación con un intervalo mínimo de "
+"%(minimum_interval)d minutos por ejecución."
 
 #, python-format
 msgid "%(rows)d rows returned"
@@ -2410,7 +2410,7 @@ msgid "By key: use row names as sorting key"
 msgstr "Por clave: utilizar los nombres de las filas como clave de ordenación"
 
 msgid "By value: use metric values as sorting key"
-msgstr "Por valor: utilizar los valores métricos como clave de ordenación"
+msgstr "Por valor: utilizar los valores de la métrica como clave de ordenación"
 
 msgid "CANCEL"
 msgstr "CANCELAR"
@@ -7162,7 +7162,7 @@ msgstr "Longitud/latitud no válida"
 
 #, python-format
 msgid "Invalid metric object: %(metric)s"
-msgstr "Objeto métrico no válido: %(metric)s"
+msgstr "Objeto de métrica no válido: %(metric)s"
 
 #, python-format
 msgid "Invalid numpy function: %(operator)s"
@@ -10087,7 +10087,7 @@ msgid "Report a bug"
 msgstr "Informar de un error"
 
 msgid "Report contents"
-msgstr "Denunciar un contenido"
+msgstr "Contenido del informe"
 
 msgid "Report failed"
 msgstr "El informe ha fallado"
@@ -10575,7 +10575,7 @@ msgid "Save dashboard"
 msgstr "Guardar panel de control"
 
 msgid "Save dataset"
-msgstr "Guardar conjunto de los datos"
+msgstr "Guardar conjunto de datos"
 
 msgid "Save for this session"
 msgstr "Guardar para esta sesión"
@@ -10918,7 +10918,7 @@ msgid "Select chart to use"
 msgstr "Selecciona el gráfico a usar"
 
 msgid "Select chart type"
-msgstr "Seleccionar tipo de visualización"
+msgstr "Seleccionar tipo de gráfico"
 
 msgid "Select charts"
 msgstr "Seleccionar gráficos"
@@ -10954,7 +10954,7 @@ msgstr "Selecciona el panel de control a utilizar"
 
 #, -ERR:PROP-NOT-FOUND-
 msgid "Select dashboards"
-msgstr "Seleccionar panales de control"
+msgstr "Seleccionar paneles de control"
 
 msgid "Select database"
 msgstr "Seleccionar base de datos"
@@ -11848,7 +11848,7 @@ msgid "Source category"
 msgstr "Categoría de fuente"
 
 msgid "Sparkline"
-msgstr "Minigráfica"
+msgstr "Minigráfico"
 
 msgid "Spatial"
 msgstr "Espacial"
@@ -13277,7 +13277,7 @@ msgid ""
 "domain_granularity. Should be larger or equal to Time Grain"
 msgstr ""
 "La unidad de tiempo para cada bloque. Debe ser una unidad más pequeña que"
-" domain_granularity. Debe ser mayor o igual que el intervalo de tiempo."
+" domain_granularity. Debe ser mayor o igual que la granularidad temporal."
 
 msgid "The time unit used for the grouping of blocks"
 msgstr "La unidad de tiempo utilizada para la agrupación de bloques"
@@ -13564,7 +13564,7 @@ msgstr "Ha habido un problema al recuperar tu gráfico: %s"
 
 #, python-format
 msgid "There was an issue fetching your dashboards: %s"
-msgstr "Hubo un problema al obtener tus dashboards: %s"
+msgstr "Se ha producido un problema al obtener tus paneles de control: %s"
 
 #, python-format
 msgid "There was an issue fetching your recent activity: %s"
@@ -16048,7 +16048,7 @@ msgid "Zoom level of the map"
 msgstr "Nivel de «zoom» del mapa"
 
 msgid "[ untitled dashboard ]"
-msgstr "[ untitled dashboard ]"
+msgstr "[ panel de control sin título ]"
 
 msgid "[Longitude] and [Latitude] columns must be present in [Group By]"
 msgstr "Las columnas [Longitude] y [Latitude] deben estar presentes en [Group By]"
@@ -16057,16 +16057,16 @@ msgid "[Longitude] and [Latitude] must be set"
 msgstr "Se deben establecer la [Longitude] y la [Latitude]"
 
 msgid "[Missing Dataset]"
-msgstr "[Missing Dataset]"
+msgstr "[Conjunto de datos no encontrado]"
 
 msgid "[Untitled]"
-msgstr "[Untitled]"
+msgstr "[Sin título]"
 
 msgid "[asc]"
 msgstr "[asc]"
 
 msgid "[dashboard name]"
-msgstr "[dashboard name]"
+msgstr "[nombre del panel de control]"
 
 msgid "[desc]"
 msgstr "[desc]"
@@ -16510,17 +16510,19 @@ msgid ""
 " Lab tabs using this database open. Are you sure you want to continue? "
 "Deleting the database will break those objects."
 msgstr ""
-"La base de datos %s está vinculada a %s gráficos que aparecen en %s "
-"dashboards. ¿Estás seguro de que quieres continuar? Eliminar la base de "
-"datos dejará inutilizables esos objetos."
+"está vinculada a %s gráficos que aparecen en %s paneles de control y los "
+"usuarios tienen %s pestañas de SQL Lab abiertas que utilizan esta base de"
+" datos. ¿Seguro que quieres continuar? Eliminar la base de datos dejará "
+"inutilizables esos objetos."
 
 #, python-format
 msgid ""
 "is linked to %s charts that appear on %s dashboards. Are you sure you "
 "want to continue? Deleting the dataset will break those objects."
 msgstr ""
-"esta linkeado a %s gráficos que aparecen en %s tableros. ¿Está segurode "
-"que desea continuar? Eliminar el conjunto de datos romperá esos objetos."
+"está vinculado a %s gráficos que aparecen en %s paneles de control. "
+"¿Seguro que quieres continuar? Eliminar el conjunto de datos dejará "
+"inutilizables esos objetos."
 
 msgid "is not"
 msgstr "no es"
