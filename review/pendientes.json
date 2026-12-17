@@ -1,0 +1,4310 @@
+[
+{
+"id": " for details.",
+"cur": "Detalles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": " to check for details.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": " to see details.",
+"cur": "Ver detalles de la consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "\"%s\" is now the system dark theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "\"%s\" is now the system default theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": [
+"%(suggestion)s instead of \"%(undefinedParameter)s?\"",
+"%(firstSuggestions)s or %(lastSuggestion)s instead of \"%(undefinedParameter)s\"?"
+],
+"cur": [
+"¿%(suggestion)s en lugar de «%(undefinedParameter)s»?",
+"¿%(firstSuggestions)s o %(lastSuggestion)s en lugar de «%(undefinedParameter)s»?"
+],
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "%s URL",
+"cur": "URL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "%s item(s)",
+"cur": "%s opción(es)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": [
+"%s record",
+"%s records..."
+],
+"cur": [
+"%s error",
+""
+],
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "%s tab selected",
+"cur": "%s seleccionado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": ", then paste the JSON below. See our",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "10 seconds",
+"cur": "30 segundos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "12 hours",
+"cur": "1 hora",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "24 hours",
+"cur": "6 horas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "6 hours",
+"cur": "6 horas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "A JavaScript function that generates a label configuration object",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "A JavaScript function that generates an icon configuration object",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "A comma separated list of columns that should be parsed as dates",
+"cur": "Elige las columnas que se analizarán como fechas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "A list of tags that have been applied to this dashboard.",
+"cur": "Una lista de etiquetas que se han aplicado a este gráfico.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "AND",
+"cur": "aleatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Access & ownership",
+"cur": "Token de acceso",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Account",
+"cur": "recuento",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Action Logs",
+"cur": "Registro de acciones",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add Group",
+"cur": "Añadir regla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add Query A and Query B identifiers to tooltips to help differentiate series",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Add alert",
+"cur": "Añadir alerta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add certification details for this dashboard",
+"cur": "Detalles de la certificación",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add display control",
+"cur": "Mostrar configuración",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add folder",
+"cur": "Añadir filtro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add or edit display controls",
+"cur": "Añadir o editar filtros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add or edit filters and controls",
+"cur": "Añadir o editar filtros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add report",
+"cur": "Añadir informe",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add theme",
+"cur": "Añadir elemento",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Add to tabs",
+"cur": "Añadir al panel de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": [
+"Added to 1 dashboard",
+"Added to %s dashboards"
+],
+"cur": [
+"Añadido a 1 panel de control",
+"Añadido a %s paneles de control"
+],
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Advanced settings",
+"cur": "Análisis avanzados",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "After making the changes, copy the query and paste in the virtual dataset SQL snippet settings.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "All records",
+"cur": "Registros en bruto",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Allow users to select multiple values",
+"cur": "Se pueden seleccionar varios valores",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while accessing the extension.",
+"cur": "Se ha producido un error al acceder al valor.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while creating the extension.",
+"cur": "Se ha producido un error al crear el valor.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while deleting the extension.",
+"cur": "Se ha producido un error al eliminar el valor.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while fetching available themes",
+"cur": "Se ha producido un error al recuperar las plantillas CSS disponibles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while fetching theme datasource values: %s",
+"cur": "Se ha producido un error al recuperar los valores de la fuente de datos del conjunto de datos: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while fetching usage data",
+"cur": "Se ha producido un error al recuperar los metadatos de la tabla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while formatting SQL",
+"cur": "Se ha producido un error al cargar el SQL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while overwriting the dataset",
+"cur": "Se ha producido un error al crear la fuente de datos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while updating the extension.",
+"cur": "Se ha producido un error al actualizar el valor.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "An error occurred while upserting the extension.",
+"cur": "Se ha producido un error al actualizar el valor.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Ant Design Theme Editor",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Any dashboards using these themes will be automatically dissociated from them.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Any dashboards using this theme will be automatically dissociated from it.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Apply Filter",
+"cur": "Aplicar filtros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Apply another dashboard filter",
+"cur": "No se puede cargar el filtro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Apply custom CSS to the dashboard. Use class names or element selectors to target specific components.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Are you sure you want to delete the selected groups?",
+"cur": "¿Seguro que quieres eliminar las reglas seleccionadas?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Are you sure you want to delete the selected themes?",
+"cur": "¿Seguro que quieres eliminar las plantillas seleccionadas?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Are you sure you want to remove the system dark theme? The application will fall back to the configuration file dark theme.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Are you sure you want to remove the system default theme? The application will fall back to the configuration file default.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Are you sure you want to set \"%s\" as the system dark theme? This will apply to all users who haven't set a personal preference.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Are you sure you want to set \"%s\" as the system default theme? This will apply to all users who haven't set a personal preference.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Ascending",
+"cur": "Orden ascendente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Authorization Request URI",
+"cur": "Se requiere autorización",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Auto-detect",
+"cur": "Autocompletar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Automatically adjust column width based on available space",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Automatically adjust column width based on content",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Automatically sync columns",
+"cur": "Tamaño automático a todas columnas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Autosize All Columns",
+"cur": "Tamaño automático a todas columnas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Autosize This Column",
+"cur": "Tamaño automático de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Basic information about the chart",
+"cur": "Información básica",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Blanks",
+"cur": "BOOLEANO",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Block %(block_num)s out of %(block_count)s",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Bounds",
+"cur": "Límites de Y",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Bounds for the X-axis. Selected time merges with min/max date of the data. When left empty, bounds dynamically defined based on the min/max of the data.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "COPY QUERY",
+"cur": "Copiar URL de la consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "CSV Export",
+"cur": "Exportar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "CSV file downloaded successfully",
+"cur": "Este panel de control se ha guardado correctamente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Cache data separately for each user based on their data access roles and permissions. When disabled, a single cache will be used for all users.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Cache timeout must be a number",
+"cur": "Los periodos deben ser un número entero",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Cannot delete system themes",
+"cur": "No se puede acceder a la consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Cannot delete theme that is set as system default or dark theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Cannot delete theme that is set as system default or dark theme.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Cannot modify system themes.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Cannot nest folders in default folders",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Captcha",
+"cur": "Crear gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Categorical palette",
+"cur": "Categórico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Cell layout & styling",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Cell title template",
+"cur": "Eliminar plantilla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Certification and additional settings",
+"cur": "Otros ajustes.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Changes the sort value of the items in the legend only",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Chart Type",
+"cur": "Título del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Chart customization to control deck.gl layer visibility",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Chart customization value is required",
+"cur": "El valor del filtro es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Chart name is required",
+"cur": "Los apellidos son obligatorios",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Chart properties",
+"cur": "Editar propiedades del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Chart type",
+"cur": "Título del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Chart was saved but could not be added to the selected tab.",
+"cur": "No se han podido eliminar los gráficos.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Charts per row",
+"cur": "Fila de encabezado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Choose from existing dashboard filters and select a value to refine your report results.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Choose how many X-Axis labels to show",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Choose layers to hide from all deck.gl Multiple Layer charts in this dashboard.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Choose numbers between %(min)s and %(max)s",
+"cur": "La anchura de la captura de pantalla debe estar entre %(min)spx y %(max)spx",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Choose...",
+"cur": "Elige una base de datos...",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Clear Sort",
+"cur": "Borrar formulario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Clear all filters",
+"cur": "borrar todos los filtros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Clear default dark theme",
+"cur": "Fecha y hora predeterminadas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Clear default light theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Clear local theme",
+"cur": "Esquema de color lineal",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Clear the selection to revert to the system default theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Click on \"Add or edit filters and controls\" option in Settings to create new dashboard filters",
+"cur": "Haz clic en la opción «Añadir o editar filtros» en Ajustes para crear nuevos filtros del panel de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Click to add new breakpoint",
+"cur": "Haz clic para añadir una nueva capa",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Client ID",
+"cur": "Anchura de la línea",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Client Secret",
+"cur": "Selección de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Close color breakpoint editor",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Code Copied!",
+"cur": "SQL copiado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Collapse All",
+"cur": "Contraer todo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Color Scheme Type",
+"cur": "Esquema de color",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Color breakpoints",
+"cur": "Puntos de ruptura del «bucket»",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Color for breakpoint",
+"cur": "Puntos de ruptura del «bucket»",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Color of the source location",
+"cur": "Color de la ubicación de destino",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Column to group by",
+"cur": "Columnas a agrupar por",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Columns and metrics",
+"cur": " para añadir métricas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Columns folder can only contain column items",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Columns to show in the tooltip.",
+"cur": "Información sobre herramientas del encabezado de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Compares metrics between different time periods. Displays time series data across multiple periods (like weeks or months) to show period-over-period trends and patterns.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Configure automatic dashboard refresh",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Configure caching and performance settings",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Configure dashboard appearance, colors, and custom CSS",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Confirm",
+"cur": "Confirmar guardado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Confirm password",
+"cur": "Confirmar contraseña",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Connect to engine",
+"cur": "Conexión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Contains",
+"cur": "Continuo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Contributions",
+"cur": "Contribución",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Copy code to clipboard",
+"cur": "Copiar al portapapeles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Copy with Headers",
+"cur": "Con un subencabezado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Could not load database driver for: %(engine)s",
+"cur": "No se ha podido cargar el controlador de la base de datos: {}",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Create Tag",
+"cur": "Crear conjunto de datos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Create a new Tag",
+"cur": "crear un nuevo gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Create and explore dataset",
+"cur": "Crear un conjunto de datos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Create matrix columns by placing charts side-by-side",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Create matrix rows by stacking charts vertically",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Currency code column",
+"cur": "Símbolo de moneda",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Custom fields not available in aggregated heatmap cells",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Custom...",
+"cur": "Personalizado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Customization type",
+"cur": "Tipo de visualización",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Customization value is required",
+"cur": "El valor del filtro es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Customizations out of scope (%d)",
+"cur": "Filtros fuera del alcance (%d)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Customize cell titles using Handlebars template syntax. Available variables: {{rowLabel}}, {{colLabel}}",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Customize the label displayed for decreasing values in the chart tooltips and legend.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Customize the label displayed for increasing values in the chart tooltips and legend.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Customize the label displayed for total values in the chart tooltips, legend, and chart axis.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Customize tooltips template",
+"cur": "Plantilla CSS",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dashboard Filter",
+"cur": "Titulo del panel de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dashboard Id",
+"cur": "panel de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dashboard chart customizations could not be updated.",
+"cur": "No se ha podido actualizar la configuración de color del panel de control.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dashboard exported as example successfully",
+"cur": "Este panel de control se ha guardado correctamente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dashboard exported successfully",
+"cur": "Este panel de control se ha guardado correctamente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dashboard name and URL configuration",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Dashboard name is required",
+"cur": "Los apellidos son obligatorios",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Data Export Options",
+"cur": "Opciones del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Datasource is required for validation",
+"cur": "Se requiere una base de datos para las alertas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Deck.gl Layer Visibility",
+"cur": "Deck.gl: diagrama de dispersión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Deckgl",
+"cur": "deckGL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Decrease color",
+"cur": "Disminución",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Decrease label",
+"cur": "Disminución",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default",
+"cur": "predeterminado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default Column Settings",
+"cur": "Ajustes de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default URL to redirect to when accessing from the dataset list page. Accepts relative URLs such as",
+"cur": "URL predeterminada de redirección al acceder desde la página de la lista de conjuntos de datos.\n            Acepta URL relativas como <span style=„white-space: nowrap;”>/superset/dashboard/{id}/</span>",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default color",
+"cur": "Catálogo predeterminado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default datetime column",
+"cur": "Fecha y hora predeterminadas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default folders cannot be nested",
+"cur": "No se ha podido crear el conjunto de datos.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Default message",
+"cur": "Valor predeterminado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Define color breakpoints for the data",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Defined through system configuration.",
+"cur": "Configuración de lat./long. no válida.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete Group?",
+"cur": "¿Eliminar el rol?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete Theme?",
+"cur": "¿Eliminar la plantilla?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete group",
+"cur": "Eliminar rol",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete item",
+"cur": "Eliminar plantilla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete theme",
+"cur": "Eliminar plantilla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete user registration",
+"cur": "Usuario eliminado: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Delete user registration?",
+"cur": "¿Eliminar la anotación?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": [
+"Deleted %(num)d theme",
+"Deleted %(num)d themes"
+],
+"cur": [
+"Se ha eliminado%(num)d conjunto de datos",
+"Se han eliminado%(num)d conjuntos de datos"
+],
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Deleted group: %s",
+"cur": "Rol eliminado: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Deleted groups: %s",
+"cur": "Roles eliminados: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Deleted user registration for user: %s",
+"cur": "Usuarios eliminados: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Descending",
+"cur": "Orden descendente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Design with",
+"cur": "Anchura mínima",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dimension is required",
+"cur": "El nombre es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dimension members",
+"cur": "Dimensiones",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dimension selection",
+"cur": "Selector de zona horaria",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dimension values",
+"cur": "Dimensiones",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display control configuration",
+"cur": "Mostrar configuración",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display control has default value",
+"cur": "El filtro tiene un valor predeterminado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display control name",
+"cur": "Mostrar nombre de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display control settings",
+"cur": "¿Mantener los ajustes de control?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display control type",
+"cur": "Mostrar nombre de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display controls",
+"cur": "Mostrar configuración",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display controls (%d)",
+"cur": "Mostrar configuración",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display controls (%s)",
+"cur": "Mostrar configuración",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display cumulative total at end",
+"cur": "Mostrar total de nivel de columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Display headers for each column at the top of the matrix",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Display labels for each row on the left side of the matrix",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Display the last queried timestamp on charts in the dashboard view",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Divides each category into subcategories based on the values in the dimension. It can be used to exclude intersections.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Don't refresh",
+"cur": "Datos actualizados",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Download to client",
+"cur": "Descargar a CSV",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Drag columns and metrics here to customize tooltip content. Order matters - items will appear in the same order in tooltips. Click the button to manually select columns and metrics.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Dttm",
+"cur": "dttm",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Duplicate folder name: %s",
+"cur": "Duplicar rol %(name)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Duration Ms",
+"cur": "Duración",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dynamic",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Dynamic group by",
+"cur": "NO AGRUPADO POR",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Dynamically select grouping columns from a dataset",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Edit %s in modal",
+"cur": "en modal",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Edit Group",
+"cur": "Editar regla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Edit alert",
+"cur": "Editar alerta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Edit group",
+"cur": "Editar regla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Edit report",
+"cur": "Editar informe",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Edit tag",
+"cur": "Editar etiqueta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Edit theme properties",
+"cur": "Editar propiedades",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Elapsed",
+"cur": "Volver a cargar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Email link",
+"cur": "Correo electrónico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enable Matrixify",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enable horizontal layout (columns)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enable icon JavaScript mode",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enable icons",
+"cur": "Columnas de la tabla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enable label JavaScript mode",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enable labels",
+"cur": "Etiquetas de intervalo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enable vertical layout (rows)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enables custom icon configuration via JavaScript",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enables custom label configuration via JavaScript",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enables rendering of icons for GeoJSON points",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enables rendering of labels for GeoJSON points",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "End (exclusive)",
+"cur": "FIN (EXCLUSIVO)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "End Time",
+"cur": "Fecha final",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Ends With",
+"cur": "Anchura del borde",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter a part of the object name",
+"cur": "Si se deben rellenar los objetos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter minimum and maximum values for the range filter",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Enter the group's description",
+"cur": "Introduce el nombre de usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter the group's label",
+"cur": "Introduce el correo electrónico del usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter the group's name",
+"cur": "Introduce el nombre de usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter the user's password",
+"cur": "Confirmar la contraseña del usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter theme name",
+"cur": "Introduce el nombre de la alerta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Enter your login and password below:",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Equals",
+"cur": "Secuencial",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error executing query. ",
+"cur": "Consulta ejecutada",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error fetching charts",
+"cur": "Error al recuperar los gráficos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error importing theme.",
+"cur": "Error de análisis",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error in jinja expression in column expression: %(msg)s",
+"cur": "Error en la expresión Jinja en la cláusula WHERE: %(msg)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error in jinja expression in datetime column: %(msg)s",
+"cur": "Error en la expresión Jinja en la cláusula WHERE: %(msg)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error in jinja expression in metric expression: %(msg)s",
+"cur": "Error en la expresión Jinja en el predicado de los valores de recuperación: %(msg)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error while fetching groups",
+"cur": "Error al recuperar los roles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Error: %s",
+"cur": "Error: %(msg)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Excel Export",
+"cur": "Informe semanal",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Excel XML Export",
+"cur": "Informe semanal",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Exclude layers (deck.gl)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Expand All",
+"cur": "Expandir todo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export All Data",
+"cur": "Borrar todos los datos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export Current View",
+"cur": "Invertir página actual",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export YAML",
+"cur": "Nombre del informe",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export as Example",
+"cur": "Exportar a Excel",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export cancelled",
+"cur": "El informe ha fallado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export failed",
+"cur": "El informe ha fallado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export failed - please try again",
+"cur": "La descarga del PDF ha fallado; actualiza e inténtalo de nuevo.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export failed: %s",
+"cur": "El informe ha fallado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export screenshot (jpeg)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Export successful: %s",
+"cur": "Exportar a .CSV completo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Export to Pivoted Excel",
+"cur": "Exportar a .CSV dinámico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Expression cannot be empty",
+"cur": "no puede estar vacío",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Extensions",
+"cur": "Dimensiones",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to apply theme: Invalid JSON",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to fetch user info:",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to load columns for dataset %s",
+"cur": "No se han podido cargar los datos del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to load top values",
+"cur": "No se ha podido detener la consulta.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to open file. Please try again.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to remove system dark theme: %s",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to remove system default theme: %s",
+"cur": "No se han podido verificar las opciones de selección: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to save chart customization",
+"cur": "No se han podido cargar los datos del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to save cross-filters setting",
+"cur": "No se ha podido guardar el alcance del filtro cruzado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to set local theme: Invalid JSON configuration",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to set system dark theme: %s",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to set system default theme: %s",
+"cur": "No se han podido verificar las opciones de selección: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Failed to store query results. Please try again.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Failed to validate expression. Please try again.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Falling back to CSV; Excel export library not available.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "False",
+"cur": "Es falso",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "File handling is not supported in this browser. Please use a modern browser like Chrome or Edge.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Fill out the registration form",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Filters and controls",
+"cur": "Controles adicionales",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "First Name",
+"cur": "Nombre",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Fit columns dynamically",
+"cur": "Ordenar columnas alfabéticamente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Folder with content must have a name",
+"cur": "Los filtros para la comparación deben tener un valor",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Folders",
+"cur": "Filtros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Forbidden",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Force Time Grain as Max Interval",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Forces selected Time Grain as the maximum interval for X Axis Labels",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Format SQL query",
+"cur": "Formato SQL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Format metrics or columns with currency symbols as prefixes or suffixes. Choose a symbol manually or use 'Auto-detect' to apply the correct symbol based on the dataset's currency code column. When multiple currencies are present, formatting falls back to neutral numbers.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Gantt Chart",
+"cur": "Gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Gantt chart visualizes important events over a time span. Every data point displayed as a separate event along a horizontal line.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "General settings",
+"cur": "Ajustes GeoJson",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Greater Than",
+"cur": "Mayor que (>)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Greater Than or Equal",
+"cur": "Mayor o igual (>=)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Group",
+"cur": "Agrupar por",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Group remaining as \"Others\"",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Grouping",
+"cur": "Ejecutando alcance",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Groups",
+"cur": "Agrupar por",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Groups remaining series into an \"Others\" category when series limit is reached. This prevents incomplete time series data from being displayed.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "HTTP Path",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Header row is required",
+"cur": "El rol es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Height of each row in pixels",
+"cur": "La anchura de la isolínea en píxeles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Hidden",
+"cur": "Mostrar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Horizontal layout (columns)",
+"cur": "Horizontal (arriba)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "How many top values to select",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Icon JavaScript config generator",
+"cur": "Generador de información sobre herramientas de JavaScript",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Icon URL",
+"cur": "Copiar URL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Icon size",
+"cur": "Tamaño de fuente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Icon size unit",
+"cur": "Tamaño de fuente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "If it stays empty, it won't be saved and will be removed from the list. To remove folders, move metrics and columns to other folders.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "If you don't save, changes will be lost.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Import Error",
+"cur": "Error de tiempo de espera",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Import themes",
+"cur": "Importar consultas  ",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "In Range",
+"cur": "Intervalo de tiempo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "In this view you can preview the first 25 rows. ",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Include Template Parameters",
+"cur": "Parámetros de plantilla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Increase color",
+"cur": "Aumento",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Increase label",
+"cur": "Aumento",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Initial tree depth",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Inside",
+"cur": "Índice",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside bottom",
+"cur": "inferior",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside bottom left",
+"cur": "Abajo a la izquierda",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside bottom right",
+"cur": "Abajo a la derecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside left",
+"cur": "Anclar a la izquierda",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside right",
+"cur": "Anclar a la derecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside top",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Inside top left",
+"cur": "Arriba a la izquierda",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Inside top right",
+"cur": "Arriba a la derecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Invalid JSON metadata",
+"cur": "Metadatos JSON",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Invalid SQL: %(error)s",
+"cur": "Función NumPy no válida: %(operator)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Invalid color",
+"cur": "Colores del intervalo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Invalid expression",
+"cur": "Expresión CRON no válida",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Invalid formula expression",
+"cur": "Expresión CRON no válida",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Invalid username or password",
+"cur": "El nombre de usuario o la contraseña son incorrectos.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Is Active?",
+"cur": "¿Está activo?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "It won't be removed even if empty. It won't be shown in chart editing view if empty.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "It’s not recommended to truncate Y axis in Bar chart.",
+"cur": "No se recomienda truncar el eje en el gráfico de barras.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "JSON Configuration",
+"cur": "Configuración de la columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "JSON metadata and advanced configuration",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Label JavaScript config generator",
+"cur": "Generador de información sobre herramientas de JavaScript",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Label ascending",
+"cur": "valor ascendente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Label color",
+"cur": "Color de relleno",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Label descending",
+"cur": "valor descendente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Label property name",
+"cur": "Nombre de la alerta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Label size",
+"cur": "Línea de la etiqueta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Label size unit",
+"cur": "Línea de la etiqueta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Languages",
+"cur": "Intervalos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Last Name",
+"cur": "Apellido(s)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Last queried at",
+"cur": "Último trimestre",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Less Than",
+"cur": "Menor que (<)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Less Than or Equal",
+"cur": "Menor o igual (<=)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Limit",
+"cur": "LÍMITE",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Linear palette",
+"cur": "Borrar todo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "List",
+"cur": "Último",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "List Groups",
+"cur": "Listar roles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Load CSS template (optional)",
+"cur": "Cargar una plantilla CSS",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Loading deck.gl layers...",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Loading timezones...",
+"cur": "Cargando...",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Local",
+"cur": "Escala logarítmica",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Local theme set for preview",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Local theme set to \"%s\"",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Log",
+"cur": "registro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Manage dashboard owners and access permissions",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Match system",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Matrixify",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Max value",
+"cur": "Valor máximo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Maximum folder nesting depth reached",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Meters",
+"cur": "metros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Method to compute the displayed value. \"Overall value\" calculates a single metric across the entire filtered time period, ideal for non-additive metrics like ratios, averages, or distinct counts. Other methods operate over the time series data points.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Metric for ordering",
+"cur": "Métrica para valores de nodo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Metric to use for ordering Top N values",
+"cur": "Métrica para valores de nodo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Metrics / Dimensions",
+"cur": "Es la dimensión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Metrics folder can only contain metric items",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Metrics to show in the tooltip.",
+"cur": "Si se debe mostrar el valor total en la información sobre herramientas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Min value",
+"cur": "Valor en minutos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Min value cannot be greater than max value",
+"cur": "El valor mínimo no puede ser mayor que el valor máximo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Min value should be smaller or equal to max value",
+"cur": "Este valor debe ser menor que el valor de destino derecho",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Modified from \"%s\" template",
+"cur": "Cargar una plantilla CSS",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "More Options",
+"cur": "Opciones de mapa",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Name your folder and to edit it later, click on the folder name",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Native filter column is required",
+"cur": "El valor del filtro es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Native filter values has no values",
+"cur": "Valores disponibles del filtro previo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "New",
+"cur": "Ahora",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No Logs yet",
+"cur": "Todavía no hay %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No SQL query found",
+"cur": "Consulta SQL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No deck.gl multi layer charts found in this dashboard.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "No groups",
+"cur": "NO AGRUPADO POR",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No groups yet",
+"cur": "Todavía no hay reglas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No items",
+"cur": "No hay filtros",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No matching results found",
+"cur": "No se han encontrado registros coincidentes",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No roles",
+"cur": "Todavía no hay roles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "No user registrations yet",
+"cur": "Todavía no hay usuarios",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Not Contains",
+"cur": "Denunciar un contenido",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Not Equal",
+"cur": "No es igual a (≠)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Not set",
+"cur": "Todavía no hay %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Number of charts per row when not fitting dynamically",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Number of charts to display per row",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Number of top values",
+"cur": "Formato numérico  ",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Numbers must be within %(min)s and %(max)s",
+"cur": "La anchura de la captura de pantalla debe estar entre %(min)spx y %(max)spx",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "OAuth2 client information",
+"cur": "Información básica",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "OR",
+"cur": "o",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Only the default catalog is supported for this connection",
+"cur": "El catálogo predeterminado que debe utilizarse para la conexión.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Open SQL Lab in a new tab",
+"cur": "Ejecutar consulta en una nueva pestaña",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Open in SQL lab",
+"cur": "Abrir en SQL Lab",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Page",
+"cur": "Uso",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Page Size:",
+"cur": "page_size.all",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Password:",
+"cur": "Contraseña",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Paste",
+"cur": "Actualizar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Per user caching",
+"cur": "Porcentaje de cambio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Percentage metric calculation",
+"cur": "Métricas de porcentaje",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Personal info",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Pin Column",
+"cur": "Columna de líneas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Pin to the result panel",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Pivot Mode",
+"cur": "modo de edición",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Pivots",
+"cur": "Pivotado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please enter a valid email",
+"cur": "Introduce una dirección de correo electrónico válida",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please enter your email",
+"cur": "Introduce una dirección de correo electrónico válida",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please enter your first name",
+"cur": "Introduce el nombre del usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please enter your last name",
+"cur": "Introduce los apellidos del usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please enter your password",
+"cur": "Confirma tu contraseña",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please enter your username",
+"cur": "Introduce el nombre de usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please fix the following errors",
+"cur": "Tenemos las siguientes claves: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please provide a valid min or max value",
+"cur": "Proporciona un intervalo válido",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Please select at least one role or group",
+"cur": "Elige al menos un «groupby»",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Processing export for %s",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Processing export...",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Query State",
+"cur": "Consulta A",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Query cannot be loaded.",
+"cur": "No se ha podido cargar la consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Query data in SQL Lab",
+"cur": "CONSULTAR DATOS EN SQL LAB",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Queued",
+"cur": "consultas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Range Inputs",
+"cur": "Intervalos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Range Type",
+"cur": "TIPO DE INTERVALO",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Range type",
+"cur": "TIPO DE INTERVALO",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Referrer",
+"cur": "Actualizar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Refresh frequency must be at least %s seconds",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Refresh interval set for this session",
+"cur": "Guardar para esta sesión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Refresh settings",
+"cur": "Ajustes de archivo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Register",
+"cur": "Filtro previo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Registration date",
+"cur": "Fecha de inicio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Registration hash",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Registration successful",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Remove System Dark Theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Remove System Default Theme",
+"cur": "Actualizar los valores predeterminados",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Reset Columns",
+"cur": "Restablecer columnas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Reset all folders to default",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Reset my password",
+"cur": "%s CONTRASEÑA",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Reset password",
+"cur": "%s CONTRASEÑA",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Reset to default folders?",
+"cur": "Actualizar los valores predeterminados",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Resize",
+"cur": "Restablecer",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Retry",
+"cur": "Creador ",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Right Panel",
+"cur": "Valor derecho",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Row Limit: percentages are calculated based on the subset of data retrieved, respecting the row limit. All Records: Percentages are calculated based on the total dataset, ignoring the row limit.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Row height",
+"cur": "Peso",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Running block %(block_num)s out of %(block_count)s",
+"cur": "Ejecutando instrucción %(block_num)s de %(block_count)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "SQL was formatted",
+"cur": "Formato del eje Y",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "SSL",
+"cur": "sql",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Save changes to your chart?",
+"cur": "Guardar cambios",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Save changes to your dashboard?",
+"cur": "Guardar e ir al panel de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Save color breakpoint values",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Search all metrics & columns",
+"cur": "Buscar métricas y columnas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Search columns...",
+"cur": "Buscar columnas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Search owners",
+"cur": "Seleccionar propietarios",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Search roles",
+"cur": "Buscar columnas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Search tags",
+"cur": "Seleccionar etiquetas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select All",
+"cur": "Deseleccionar todo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select Database and Schema",
+"cur": "Seleccionar base de datos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select Filter",
+"cur": "Seleccionar filtro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select Value",
+"cur": "Valor izquierdo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select a CSS template",
+"cur": "Cargar una plantilla CSS",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select a linear color scheme",
+"cur": "Selecciona el esquema de color",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select a predefined CSS template to apply to your dashboard",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Select a theme",
+"cur": "Selecciona un esquema",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select all",
+"cur": "Deseleccionar todo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select currency code column",
+"cur": "Selecciona una columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select datetime column",
+"cur": "Selecciona una columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select dimension",
+"cur": "Selecciona una dimensión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select dimension and values",
+"cur": "Selecciona una dimensión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select dimension for Top N",
+"cur": "Selecciona una dimensión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select dimension values",
+"cur": "Selecciona una dimensión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select groups",
+"cur": "Seleccionar roles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select layers in the order you want them stacked. First selected appears at the bottom.Layers let you combine multiple visualizations on one map. Each layer is a saved deck.gl chart (like scatter plots, polygons, or arcs) that displays different data or insights. Stack them to reveal patterns and relationships across your data.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Select layers to hide",
+"cur": "Selecciona el gráfico a usar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select the color used for values that indicate an increase in the chart",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Select the color used for values that represent total bars in the chart",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Select the color used for values ​​that indicate a decrease in the chart.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Select the column containing currency codes such as USD, EUR, GBP, etc. Used when building charts when 'Auto-detect' currency formatting is enabled. If this column is not set or if a chart metric contains multiple currencies, charts will fall back to neutral numeric formatting.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Select the fixed color",
+"cur": "Selecciona la columna geojson",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select the type of color scheme to use.",
+"cur": "Selecciona el esquema de color",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select users",
+"cur": "Seleccionar propietarios",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Select values",
+"cur": "Seleccionar roles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Selection method",
+"cur": "Selecciona el método de entrega",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Series decrease setting",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Series increase setting",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Series settings",
+"cur": "Ajustes de archivo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Series total setting",
+"cur": "¿Mantener los ajustes de control?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Server pagination needs to be enabled for values over %s",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Set System Dark Theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Set System Default Theme",
+"cur": "Fecha y hora predeterminadas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Set as default dark theme",
+"cur": "Fecha y hora predeterminadas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Set as default light theme",
+"cur": "El filtro tiene un valor predeterminado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Set auto-refresh",
+"cur": "Establecer intervalo de actualización automática",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Set local theme for testing",
+"cur": "Habilitar previsión",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Set local theme for testing (preview only)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Set refresh frequency for current session only.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Set the automatic refresh frequency for this dashboard.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Set the automatic refresh frequency for this dashboard. The dashboard will reload its data at the specified interval.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Sets the default temporal column for this dataset. Automatically selected as the time column when building charts that require a time dimension and used in dashboard level time filters.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Show Metric Name",
+"cur": "Mostrar nombres de las métricas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show X-axis",
+"cur": "Mostrar eje Y",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show chart query timestamps",
+"cur": "Mostrar marca de tiempo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show column headers",
+"cur": "Mostrar Columna",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show min/max axis labels",
+"cur": "Etiqueta del eje X",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show query identifiers",
+"cur": "Ver detalles de la consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show row labels",
+"cur": "Mostrar etiquetas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Show value",
+"cur": "Mostrar valor",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sign in",
+"cur": "No está en",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sign in with",
+"cur": "Iniciar sesión con",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Skip rows is required",
+"cur": "El rol es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Skipped %d system themes that cannot be deleted",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Slice Id",
+"cur": "Anchura de la línea",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Slider",
+"cur": "Sólido",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Slider and range input",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Something went wrong while saving the user info",
+"cur": "Lo sentimos, se ha producido un error. Inténtalo de nuevo.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sort Ascending",
+"cur": "Orden ascendente",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sort by data",
+"cur": "Ordenar por",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sort display control values",
+"cur": "Ordenar valores de filtro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sort legend",
+"cur": "Mostrar leyenda",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Sort order",
+"cur": "Orden de la serie",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Source Color",
+"cur": "Color del trazo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Split stack by",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Stack in groups, where each group corresponds to a dimension",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Start (inclusive)",
+"cur": "INICIO (INCLUSIVO)",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Start Time",
+"cur": "Fecha de inicio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Starts With",
+"cur": "Anchura del gráfico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Styling",
+"cur": "CADENA",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Subcategories",
+"cur": "Categoría",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Superset docs link",
+"cur": "Gráfico Superset",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "System",
+"cur": "transmitir",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "System Theme - Read Only",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "System dark theme removed",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "System default theme removed",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Table V2",
+"cur": "Tabla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Table name is required",
+"cur": "El nombre del rol es obligatorio",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Template for cell titles. Use Handlebars templating syntax (a popular templating library that uses double curly brackets for variable substitution): {{row}}, {{column}}, {{rowLabel}}, {{columnLabel}}",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Template processing error: %(error)s",
+"cur": "Error de análisis: %(error)s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Template processing failed: %(ex)s",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The X-axis is not on the filters list which will prevent it from being used in time range filters in dashboards. Would you like to add it to the filters list?",
+"cur": "El eje X no está en la lista de filtros, lo que impedirá que se utilice en\n            los filtros de intervalo de tiempo de los paneles de control. ¿Quieres añadirlo a la lista de filtros?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The color of the point labels",
+"cur": "El color de la isolínea",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The color used when a value doesn't match any defined breakpoints.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The dataset columns will be automatically synced\n              based on the changes in your SQL query. If your changes don't\n              impact the column definitions, you might want to skip this step.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The display name of your dashboard",
+"cur": "Añadir el nombre del panel de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The extension %(id)s could not be loaded.",
+"cur": "La extensión del archivo no está permitida.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The feature property to use for point labels",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The font size of the point labels",
+"cur": "Si se debe mostrar el puntero",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The group has been created successfully.",
+"cur": "El informe se ha creado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The group has been updated successfully.",
+"cur": "La anotación se ha actualizado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The image URL of the icon to display for GeoJSON points. Note that the image URL must conform to the content security policy (CSP) in order to load correctly.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The initial level (depth) of the tree. If set as -1 all nodes are expanded.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The number of results displayed is limited to %(rows)d.",
+"cur": "El número de filas mostradas está limitado a %(rows)d por la consulta.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The password reset was successful",
+"cur": "Este panel de control se ha guardado correctamente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The role has been created successfully.",
+"cur": "El informe se ha creado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The role has been duplicated successfully.",
+"cur": "El informe se ha creado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The role has been updated successfully.",
+"cur": "La anotación se ha actualizado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The size of the point icons",
+"cur": "La anchura de la isolínea en píxeles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The two passwords that you entered do not match!",
+"cur": "Las contraseñas no coinciden",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The unit for icon size",
+"cur": "Tamaño de fuente del subtítulo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The unit for label size",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "The user has been updated successfully.",
+"cur": "Este panel de control se ha guardado correctamente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The user was updated successfully",
+"cur": "Este panel de control se ha guardado correctamente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "The values overlap other breakpoint values",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Theme",
+"cur": "Hora/fecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Theme imported",
+"cur": "Datos importados",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Theme not found.",
+"cur": "No se ha encontrado la plantilla CSS.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Themes",
+"cur": "Hora/fecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Themes could not be deleted.",
+"cur": "No se ha podido eliminar la etiqueta.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error creating the group. Please, try again.",
+"cur": "Se ha producido un error al generar el enlace permanente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error creating the role. Please, try again.",
+"cur": "Se ha producido un error al generar el enlace permanente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error creating the user. Please, try again.",
+"cur": "Se ha producido un error al generar el enlace permanente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error duplicating the role. Please, try again.",
+"cur": "Ha habido un problema al duplicar el conjunto de datos.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error loading users.",
+"cur": "Se ha producido un error al cargar las tablas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error updating the group. Please, try again.",
+"cur": "Se ha producido un error al generar el enlace permanente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error updating the role. Please, try again.",
+"cur": "Se ha producido un error al generar el enlace permanente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error updating the user. Please, try again.",
+"cur": "Se ha producido un error al generar el enlace permanente.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an error while fetching users",
+"cur": "Se ha producido un error al recuperar el conjunto de datos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue deleting registration for user: %s",
+"cur": "Hubo un problema eliminando las reglas: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue deleting the selected themes: %s",
+"cur": "Ha habido un problema al eliminar las plantillas seleccionadas: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue exporting the database",
+"cur": "Ha habido un problema al duplicar el conjunto de datos.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue exporting the selected charts",
+"cur": "Ha habido un problema al eliminar los gráficos seleccionados: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue exporting the selected dashboards",
+"cur": "Ha habido un problema al eliminar los paneles seleccionados: ",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue exporting the selected datasets",
+"cur": "Ha habido un problema al eliminar los conjuntos de datos seleccionados: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue exporting the selected themes",
+"cur": "Ha habido un problema al eliminar las plantillas seleccionadas: %s",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "There was an issue fetching reports.",
+"cur": "Ha habido un problema al recuperar tu gráfico: %s ",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This action will permanently delete the group.",
+"cur": "Esta acción eliminará permanentemente el rol.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This action will permanently delete the theme.",
+"cur": "Esta acción eliminará permanentemente la plantilla.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This action will permanently delete the user registration.",
+"cur": "Esta acción eliminará permanentemente el usuario.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This database does not allow for DDL/DML, but the query mutates data. Please contact your administrator for more assistance.",
+"cur": "Esta base de datos no permite DDL/DML y la consulta no se pudo analizar para confirmar que es una consulta de solo lectura. Ponte en contacto con tu administrador para obtener más ayuda.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This email is already associated with an account. Please choose another one.",
+"cur": "Este correo electrónico ya está asociado con una cuenta.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This feature is experimental and may change or have limitations",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This filter already exist on the report",
+"cur": "La lista de valores del filtro no puede estar vacía",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This folder is currently empty",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This folder only accepts columns",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This folder only accepts metrics",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This is a default columns folder. Its name cannot be changed or removed. It can stay empty but will only accept column items.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This is a default metrics folder. Its name cannot be changed or removed. It can stay empty but will only accept metric items.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This is custom error message for a",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This is custom error message for b",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This is the default dark theme",
+"cur": "Fecha y hora predeterminadas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This is the default folder",
+"cur": "Actualizar los valores predeterminados",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This is the default light theme",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This may be due to the extension not being activated or the content not being available.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This name is already taken. Please choose another one.",
+"cur": "Este nombre de usuario ya está en uso. Elige uno distinto.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "This theme is set locally",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This theme is set locally for your session",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "This will reorganize all metrics and columns into default folders. Any custom folders will be removed.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Threshold for Other",
+"cur": "Umbral",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Time column chart customization plugin",
+"cur": "«Plugin» de filtro de columna de hora/fecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Time grain chart customization plugin",
+"cur": "«Plugin» de filtro de granularidad temporal",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Timeline",
+"cur": "Zona horaria",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "To begin using your Google Sheets, you need to create a database first. Databases are used as a way to identify your data so that it can be queried and visualized. This database will hold all of your individual Google Sheets you choose to connect here.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "To entire row",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "To text color",
+"cur": "Color de destino",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Token Request URI",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Tool Panel",
+"cur": "Todos los paneles",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Tooltip (columns)",
+"cur": "Contenido de la información sobre herramientas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Tooltip (metrics)",
+"cur": "Ordenar información sobre herramientas por métrica",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Tooltip contents",
+"cur": "Contenido de la información sobre herramientas",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Top n",
+"cur": "arriba",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Total color",
+"cur": "Color del punto",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Total label",
+"cur": "Valor total",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "True",
+"cur": "MAR",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Type of chart to display in sparkline",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "UI theme administration is not enabled.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "URL Slug",
+"cur": "«Slug» de la URL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Unable to create report: User email address is required but not found. Please ensure your user profile has a valid email address.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Unable to identify temporal column for date range time comparison.Please ensure your dataset has a properly configured time column.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Unable to read the file, please refresh and try again.",
+"cur": "La descarga de la imagen ha fallado; actualiza e inténtalo de nuevo.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Ungroup By",
+"cur": "Agrupar por",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Unknown Error",
+"cur": "Error desconocido",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Unsupported file type. Please use CSV, Excel, or Columnar files.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Unverified",
+"cur": "Sin definir",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Use Handlebars syntax to create custom tooltips. Available variables are based on your tooltip contents selection above.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Use automatic color",
+"cur": "Color automático",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Use gradient",
+"cur": "Granularidad temporal",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "User Name",
+"cur": "Nombre de usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "User Registrations",
+"cur": "Usar proporciones de área",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "User info",
+"cur": "Usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "User must select a value before applying the chart customization",
+"cur": "El usuario debe seleccionar un valor antes de aplicar el filtro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "User must select a value before applying the customization",
+"cur": "El usuario debe seleccionar un valor antes de aplicar el filtro",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "User registrations",
+"cur": "Usar proporciones de área",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Username:",
+"cur": "Nombre de usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Valid SQL expression",
+"cur": "Expresión SQL",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Validate query",
+"cur": "Ver consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Validate your expression",
+"cur": "Expresión CRON no válida",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Validating...",
+"cur": "Cargando...",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Value Aggregation",
+"cur": "Agregación",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Value Columns",
+"cur": "Columnas de la tabla",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Values",
+"cur": "Valor",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Values less than this percentage will be grouped into the Other category.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Vertical layout (rows)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "View theme properties",
+"cur": "Editar propiedades",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Warehouse",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "We are unable to connect to your database.",
+"cur": "No se ha podido conectar a la base de datos «%(database)s».",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "We are working on your query",
+"cur": "Etiqueta para tu consulta",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "We were unable to activate or deactivate this report.",
+"cur": "No hemos podido activar o desactivar este informe.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "When enabled, the axis will display labels for the minimum and maximum values of your data",
+"cur": "Si se deben mostrar los valores mínimo y máximo del eje Y",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "When specifying SQL, the datasource acts as a view. Superset will use this statement as a subquery while grouping and filtering on the generated parent queries.If changes are made to your SQL query, columns in your dataset will be synced when saving the dataset.",
+"cur": "Al especificar SQL, la fuente de datos actúa como una vista. Superset utilizará esta instrucción como una subconsulta mientras agrupa y filtra las consultas principales generadas.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Whether to display the X Axis",
+"cur": "Si se deben mostrar las etiquetas.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Whether to display the Y Axis",
+"cur": "Si se deben mostrar las etiquetas.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Whether to display the metric name",
+"cur": "Si se debe mostrar el nombre de la métrica como título",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Why do I need to create a database?",
+"cur": "¿Quieres añadir una nueva base de datos?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "X Axis Label Interval",
+"cur": "Etiqueta del eje X",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "X Axis Number Format",
+"cur": "Formato del eje X",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "You are editing a query from the virtual dataset ",
+"cur": "Se ha eliminado 1 columna del conjunto de datos virtual",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "You are importing one or more themes that already exist. Overwriting might cause you to lose some of your work. Are you sure you want to overwrite?",
+"cur": "Estás importando uno o más conjuntos de datos que ya existen. Si los sobrescribes, podrías perder parte de tu trabajo. ¿Seguro que quieres sobrescribir?",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "You have unsaved changes",
+"cur": "Tienes cambios sin guardar.",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "Your account is activated. You can log in with your credentials.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Your changes will be lost if you leave without saving.",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "Your user information",
+"cur": "Información general",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "[untitled customization]",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "begins with",
+"cur": "Iniciar sesión con",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "beta",
+"cur": "Adicional",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "charts",
+"cur": "Gráficos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "containing",
+"cur": "Continuar",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "dashboards",
+"cur": "Paneles de control",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "deck.gl layers (charts)",
+"cur": "deck.gl: gráficos",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "documentation",
+"cur": "Documentación",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "ends with",
+"cur": "Anchura del borde",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "formatted",
+"cur": "Fecha formateada",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "https://",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "is expected to be a Mapbox/OSM URL (eg. mapbox://styles/...) or a tile server URL (eg. tile://http...)",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "is false",
+"cur": "Es falso",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "is not null",
+"cur": "No es nulo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "is null",
+"cur": "Es nulo",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "is true",
+"cur": "Es verdadero",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "metric type icon",
+"cur": "icono de tipo numérico",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "not containing",
+"cur": "No está en",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "of",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "original",
+"cur": "Original",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "pivoted_xlsx",
+"cur": "Pivotado",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "schema1,schema2",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "superset.example.com",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+},
+{
+"id": "theme",
+"cur": "Hora/fecha",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "to",
+"cur": "arriba",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "username",
+"cur": "Nombre de usuario",
+"estado": "fuzzy",
+"ctx": []
+},
+{
+"id": "your-project-1234-a1",
+"cur": "",
+"estado": "sin_traducir",
+"ctx": []
+}
+]

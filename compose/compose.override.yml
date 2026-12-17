@@ -1,0 +1,21 @@
+# Traducción al castellano de Superset 6.1.0 SIN modificar la imagen oficial.
+# Se monta el catálogo compilado (solo lectura) sobre la ruta que Superset ya lee.
+#
+# Uso (define antes la ruta ABSOLUTA de este repositorio):
+#   export SUPERSET_I18N_ES_DIR=/ruta/absoluta/superset-i18n-es
+#   docker compose -f docker-compose.yml -f compose.override.yml up -d --force-recreate
+#
+# Ajusta los nombres de servicio a los de tu docker-compose.yml. Monta en todos los servicios que
+# generan texto visible: web, worker (informes, alertas, correos) y beat si lo usas.
+# Compose combina los volumes del override con los del base por ruta de montaje en el contenedor,
+# así que los montajes que ya tengas se conservan.
+x-i18n-es: &i18n-es
+  - ${SUPERSET_I18N_ES_DIR:?Define SUPERSET_I18N_ES_DIR con la ruta absoluta de superset-i18n-es}/dist/6.1.0/es/LC_MESSAGES:/app/superset/translations/es/LC_MESSAGES:ro
+
+services:
+  superset:
+    volumes: *i18n-es
+  superset-worker:
+    volumes: *i18n-es
+  superset-worker-beat:
+    volumes: *i18n-es

@@ -1,0 +1,14 @@
+{
+"%(rows)d rows returned": "%(rows)d filas devueltas",
+"An error occurred while creating the copy link.": "Se ha producido un error al crear el enlace de copia.",
+"Changed on": "Cambiado el",
+"Click to edit": "Haz clic para editar",
+"Creator": "Creador",
+"Defines the value that determines the boundary between different regions or levels in the data ": "Define el valor que determina el límite entre diferentes regiones o niveles en los datos ",
+"Import queries": "Importar consultas",
+"Invalid rolling_type: %(type)s": "Tipo móvil no válido: %(type)s",
+"Number format": "Formato numérico",
+"Operator undefined for aggregator: %(name)s": "No se ha definido un operador para el agregador: %(name)s",
+"There was an error retrieving dashboard tabs.": "Se ha producido un error al recuperar las pestañas del panel de control.",
+"There was an issue fetching your chart: %s": "Ha habido un problema al recuperar tu gráfico: %s"
+}

@@ -1,0 +1,36 @@
+ingles,castellano,origen
+Dashboard,Panel de control,catalogo 6.1.0
+Chart,Gráfico,catalogo 6.1.0
+Dataset,Conjunto de datos,catalogo 6.1.0
+Database,Base de datos,catalogo 6.1.0
+Datasource,Fuente de datos,catalogo 6.1.0
+Saved query,Consulta guardada,catalogo 6.1.0
+Annotation layer,Capa de anotación,catalogo 6.1.0
+Alert,Alerta,catalogo 6.1.0
+Report,Informe,catalogo 6.1.0
+Metric,Métrica,catalogo 6.1.0
+Column,Columna,catalogo 6.1.0
+Cross-filter,Filtro cruzado,catalogo 6.1.0
+Native filter,Filtro nativo,catalogo 6.1.0
+Time grain,Granularidad temporal,catalogo 6.1.0
+Pivot Table,Tabla dinámica,catalogo 6.1.0
+Owner,Propietario,catalogo 6.1.0
+Role,Rol,catalogo 6.1.0
+CSS template,Plantilla CSS,catalogo 6.1.0
+tooltip,información sobre herramientas,catalogo 6.1.0
+Layout,Diseño,catalogo 6.1.0
+Tab,Pestaña,catalogo 6.1.0
+or,o,catalogo 6.1.0
+SQL Lab,SQL Lab (no se traduce),catalogo 6.1.0
+Theme,Tema,revision 2026-12 (el catalogo tenia un fuzzy erroneo)
+Group,Grupo,revision 2026-12
+Folder,Carpeta,revision 2026-12
+Display control,Control de visualización,revision 2026-12
+Breakpoint,Punto de ruptura,revision 2026-12 (coherente con el catalogo)
+Extension,Extensión,revision 2026-12
+Top N,N principales,revision 2026-12
+AND,Y,revision 2026-12
+OR,O,revision 2026-12
+Slider,Control deslizante,revision 2026-12
+Sparkline,Minigráfico,revision 2026-12
+Registration (user),Registro de usuario,revision 2026-12
