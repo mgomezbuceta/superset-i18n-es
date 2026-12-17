@@ -1052,6 +1052,7 @@
       ],
       "Big Number with Trendline": ["Número grande con línea de tendencia"],
       "Bins": ["Contenedores"],
+      "Blanks": ["Vacíos"],
       "Block %(block_num)s out of %(block_count)s": [
         "Bloque %(block_num)s de %(block_count)s"
       ],
@@ -2139,6 +2140,7 @@
       "Deck.gl - Scatter plot": ["Deck.gl: diagrama de dispersión"],
       "Deck.gl - Screen Grid": ["Deck.gl: cuadrícula de pantalla"],
       "Deck.gl Layer Visibility": ["Visibilidad de capas de Deck.gl"],
+      "Deckgl": ["Deckgl"],
       "Decrease": ["Disminución"],
       "Decrease color": ["Color de disminución"],
       "Decrease label": ["Etiqueta de disminución"],
@@ -2481,6 +2483,7 @@
       "Drop columns/metrics here or click": [
         "Suelta las columnas/métricas aquí o haz clic"
       ],
+      "Dttm": ["Dttm"],
       "Duplicate": ["Duplicar"],
       "Duplicate column name(s): %(columns)s": [
         "Duplicar nombre(s) de columna: %(columns)s"
@@ -3532,6 +3535,7 @@
       "Last name": ["Apellido(s)"],
       "Last name is required": ["Los apellidos son obligatorios"],
       "Last quarter": ["Último trimestre"],
+      "Last queried at": ["Última consulta"],
       "Last run": ["Última ejecución"],
       "Last week": ["Última semana"],
       "Last year": ["Último año"],
@@ -4433,6 +4437,7 @@
       "Pin Left": ["Anclar a la izquierda"],
       "Pin Right": ["Anclar a la derecha"],
       "Pin to the result panel": ["Anclar al panel de resultados"],
+      "Pivot Mode": ["Modo dinámico"],
       "Pivot Table": ["Tabla dinámica"],
       "Pivot operation must include at least one aggregate": [
         "La operación de pivote debe incluir al menos un agregado"
@@ -4441,6 +4446,7 @@
         "La operación de pivote requiere al menos un índice"
       ],
       "Pivoted": ["Pivotado"],
+      "Pivots": ["Pivotes"],
       "Pixel height of each series": ["Altura en píxeles de cada serie"],
       "Pixels": ["Píxeles"],
       "Plain": ["Plano"],
@@ -7203,6 +7209,7 @@
       "Want to add a new database?": [
         "¿Quieres añadir una nueva base de datos?"
       ],
+      "Warehouse": ["Warehouse"],
       "Warning": ["Advertencia"],
       "Warning!": ["¡Cuidado!"],
       "Warning! Changing the dataset may break the chart if the metadata does not exist.": [
@@ -7940,6 +7947,7 @@
       "permalink state not found": [
         "no se ha encontrado el estado del enlace permanente"
       ],
+      "pivoted_xlsx": ["pivoted_xlsx"],
       "pixels": ["píxeles"],
       "previous calendar month": ["mes anterior"],
       "previous calendar quarter": ["trimestre anterior"],
@@ -7983,6 +7991,7 @@
       "temporal type icon": ["icono de tipo temporal"],
       "textarea": ["textarea"],
       "theme": ["tema"],
+      "to": ["a"],
       "top": ["arriba"],
       "undo": ["deshacer"],
       "unknown type icon": ["icono de tipo desconocido"],

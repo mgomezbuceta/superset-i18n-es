@@ -2234,7 +2234,6 @@ msgstr "Número grande con línea de tendencia"
 msgid "Bins"
 msgstr "Contenedores"
 
-#, fuzzy
 msgid "Blanks"
 msgstr "Vacíos"
 
@@ -4415,7 +4414,6 @@ msgstr "Deck.gl: cuadrícula de pantalla"
 msgid "Deck.gl Layer Visibility"
 msgstr "Visibilidad de capas de Deck.gl"
 
-#, fuzzy
 msgid "Deckgl"
 msgstr "Deckgl"
 
@@ -5165,7 +5163,6 @@ msgstr "Suelta una columna temporal aquí o haz clic"
 msgid "Drop columns/metrics here or click"
 msgstr "Suelta las columnas/métricas aquí o haz clic"
 
-#, fuzzy
 msgid "Dttm"
 msgstr "Dttm"
 
@@ -7463,7 +7460,6 @@ msgstr "Los apellidos son obligatorios"
 msgid "Last quarter"
 msgstr "Último trimestre"
 
-#, fuzzy
 msgid "Last queried at"
 msgstr "Última consulta"
 
@@ -9370,7 +9366,6 @@ msgstr "Anclar a la derecha"
 msgid "Pin to the result panel"
 msgstr "Anclar al panel de resultados"
 
-#, fuzzy
 msgid "Pivot Mode"
 msgstr "Modo dinámico"
 
@@ -9386,7 +9381,6 @@ msgstr "La operación de pivote requiere al menos un índice"
 msgid "Pivoted"
 msgstr "Pivotado"
 
-#, fuzzy
 msgid "Pivots"
 msgstr "Pivotes"
 
@@ -15152,7 +15146,6 @@ msgstr "Esperando a la base de datos..."
 msgid "Want to add a new database?"
 msgstr "¿Quieres añadir una nueva base de datos?"
 
-#, fuzzy
 msgid "Warehouse"
 msgstr "Warehouse"
 
@@ -16682,7 +16675,6 @@ msgstr ""
 msgid "permalink state not found"
 msgstr "no se ha encontrado el estado del enlace permanente"
 
-#, fuzzy
 msgid "pivoted_xlsx"
 msgstr "pivoted_xlsx"
 
@@ -16815,7 +16807,6 @@ msgstr "textarea"
 msgid "theme"
 msgstr "tema"
 
-#, fuzzy
 msgid "to"
 msgstr "a"
 
