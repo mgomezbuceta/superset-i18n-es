@@ -1,0 +1,54 @@
+{
+ "grupos": [
+  {
+   "motivo": "Identificadores, nombres de funciones, sintaxis o plantillas de nombre de fichero que no se traducen",
+   "msgids": [
+    "%(name)s.csv",
+    "%(name)s.pdf",
+    "[asc]",
+    "[desc]",
+    "annotation_layer",
+    "asfreq",
+    "bfill",
+    "bolt",
+    "crontab",
+    "css",
+    "css_template",
+    "cumsum",
+    "dttm",
+    "error_message",
+    "ffill",
+    "https://",
+    "min",
+    "nvd3",
+    "rowlevelsecurity",
+    "sql",
+    "std",
+    "textarea"
+   ]
+  },
+  {
+   "motivo": "Palabras que se escriben igual en castellano",
+   "msgids": [
+    "error",
+    "original",
+    "cardinal",
+    "beta",
+    "series"
+   ]
+  },
+  {
+   "motivo": "Valores de ejemplo (dominios, identificadores de proyecto)",
+   "msgids": [
+    "superset.example.com",
+    "your-project-1234-a1"
+   ]
+  },
+  {
+   "motivo": "Ejemplo JSON de metadatos de la tabla: los valores de ejemplo («Team details», «This table is…») se dejan en inglés a propósito",
+   "msgids": [
+    "Extra data to specify table metadata. Currently supports metadata of the format: `{ \"certification\": { \"certified_by\": \"Data Platform Team\", \"details\": \"This table is the source of truth.\" }, \"warning_markdown\": \"This is a warning.\" }`."
+   ]
+  }
+ ]
+}

@@ -13,21 +13,22 @@ BIN="$RAIZ/tools/node_modules/.bin"
 [ -f "$PO" ] || { echo "No existe $PO" >&2; exit 1; }
 [ -x "$BIN/po2json" ] || { echo "Falta ejecutar: (cd tools && npm ci)" >&2; exit 1; }
 
-# 1. Validación previa: placeholders y espacios en extremos de todo el catálogo
-python3 -I "$RAIZ/scripts/validar.py" "$PO"
+# 1. Revisión automática previa: estructura, glosario, restos en inglés y ortografía.
+#    Falla (y no compila) si encuentra problemas en entradas traducidas.
+python3 "$RAIZ/scripts/revisar.py" "$PO"
 
 mkdir -p "$DEST"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$TMP/es/LC_MESSAGES"; cp "$PO" "$TMP/es/LC_MESSAGES/messages.po"
 
-# 2. Backend. --use-fuzzy es intencionado (igual que la documentación oficial de Superset).
+# 2. Backend. Las entradas `fuzzy` NO se compilan: una cadena dudosa sale en inglés, no mal traducida.
 #    Los avisos que quedan son entradas de upstream con el flag python-format ("% of total", etc.).
-pybabel compile --use-fuzzy -d "$TMP" -l es -D messages || true
+pybabel compile -d "$TMP" -l es -D messages || true
 [ -f "$TMP/es/LC_MESSAGES/messages.mo" ] || { echo "No se generó messages.mo" >&2; exit 1; }
 cp "$TMP/es/LC_MESSAGES/messages.mo" "$DEST/messages.mo"
 
-# 3. Frontend (mismos argumentos que po2json.sh de Superset 6.1.0)
-NODE_NO_WARNINGS=1 "$BIN/po2json" --domain superset --format jed1.x --fuzzy "$PO" "$DEST/messages.json"
+# 3. Frontend (argumentos de po2json.sh de Superset 6.1.0, salvo --fuzzy: aquí no se incluyen las dudosas)
+NODE_NO_WARNINGS=1 "$BIN/po2json" --domain superset --format jed1.x "$PO" "$DEST/messages.json"
 NODE_NO_WARNINGS=1 "$BIN/prettier" --write "$DEST/messages.json" >/dev/null
 
 chmod 644 "$DEST/messages.mo" "$DEST/messages.json"

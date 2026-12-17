@@ -74,7 +74,7 @@
       ],
       "%(prefix)s %(title)s": ["%(prefix)s %(title)s"],
       "%(report_type)s schedule frequency exceeding limit. Please configure a schedule with a minimum interval of %(minimum_interval)d minutes per execution.": [
-        "la frecuencia de %(report_type)s programación excede el límite. Configura una programación con un intervalo mínimo de %(minimum_interval)d minutos por ejecución."
+        "La frecuencia de programación de %(report_type)s supera el límite. Configura una programación con un intervalo mínimo de %(minimum_interval)d minutos por ejecución."
       ],
       "%(rows)d rows returned": ["%(rows)d filas devueltas"],
       "%(suggestion)s instead of \"%(undefinedParameter)s?\"": [
@@ -1052,7 +1052,6 @@
       ],
       "Big Number with Trendline": ["Número grande con línea de tendencia"],
       "Bins": ["Contenedores"],
-      "Blanks": ["Vacíos"],
       "Block %(block_num)s out of %(block_count)s": [
         "Bloque %(block_num)s de %(block_count)s"
       ],
@@ -1114,7 +1113,7 @@
         "Por clave: utilizar los nombres de las filas como clave de ordenación"
       ],
       "By value: use metric values as sorting key": [
-        "Por valor: utilizar los valores métricos como clave de ordenación"
+        "Por valor: utilizar los valores de la métrica como clave de ordenación"
       ],
       "CANCEL": ["CANCELAR"],
       "CC recipients": ["Destinatarios CC"],
@@ -2140,7 +2139,6 @@
       "Deck.gl - Scatter plot": ["Deck.gl: diagrama de dispersión"],
       "Deck.gl - Screen Grid": ["Deck.gl: cuadrícula de pantalla"],
       "Deck.gl Layer Visibility": ["Visibilidad de capas de Deck.gl"],
-      "Deckgl": ["Deckgl"],
       "Decrease": ["Disminución"],
       "Decrease color": ["Color de disminución"],
       "Decrease label": ["Etiqueta de disminución"],
@@ -2483,7 +2481,6 @@
       "Drop columns/metrics here or click": [
         "Suelta las columnas/métricas aquí o haz clic"
       ],
-      "Dttm": ["Dttm"],
       "Duplicate": ["Duplicar"],
       "Duplicate column name(s): %(columns)s": [
         "Duplicar nombre(s) de columna: %(columns)s"
@@ -3410,7 +3407,7 @@
       ],
       "Invalid longitude/latitude": ["Longitud/latitud no válida"],
       "Invalid metric object: %(metric)s": [
-        "Objeto métrico no válido: %(metric)s"
+        "Objeto de métrica no válido: %(metric)s"
       ],
       "Invalid numpy function: %(operator)s": [
         "Función NumPy no válida: %(operator)s"
@@ -3535,7 +3532,6 @@
       "Last name": ["Apellido(s)"],
       "Last name is required": ["Los apellidos son obligatorios"],
       "Last quarter": ["Último trimestre"],
-      "Last queried at": ["Última consulta"],
       "Last run": ["Última ejecución"],
       "Last week": ["Última semana"],
       "Last year": ["Último año"],
@@ -4437,7 +4433,6 @@
       "Pin Left": ["Anclar a la izquierda"],
       "Pin Right": ["Anclar a la derecha"],
       "Pin to the result panel": ["Anclar al panel de resultados"],
-      "Pivot Mode": ["Modo dinámico"],
       "Pivot Table": ["Tabla dinámica"],
       "Pivot operation must include at least one aggregate": [
         "La operación de pivote debe incluir al menos un agregado"
@@ -4446,7 +4441,6 @@
         "La operación de pivote requiere al menos un índice"
       ],
       "Pivoted": ["Pivotado"],
-      "Pivots": ["Pivotes"],
       "Pixel height of each series": ["Altura en píxeles de cada serie"],
       "Pixels": ["Píxeles"],
       "Plain": ["Plano"],
@@ -4770,7 +4764,7 @@
         "No se ha encontrado el estado de la programación de informes"
       ],
       "Report a bug": ["Informar de un error"],
-      "Report contents": ["Denunciar un contenido"],
+      "Report contents": ["Contenido del informe"],
       "Report failed": ["El informe ha fallado"],
       "Report is active": ["El informe está activo"],
       "Report name": ["Nombre del informe"],
@@ -4988,7 +4982,7 @@
         "Guardar los valores de los puntos de ruptura de color"
       ],
       "Save dashboard": ["Guardar panel de control"],
-      "Save dataset": ["Guardar conjunto de los datos"],
+      "Save dataset": ["Guardar conjunto de datos"],
       "Save for this session": ["Guardar para esta sesión"],
       "Save or Overwrite Dataset": ["Guardar o sobrescribir conjunto de datos"],
       "Save query": ["Guardar consulta"],
@@ -5138,7 +5132,7 @@
       "Select channels": ["Seleccionar canales"],
       "Select chart": ["Seleccionar gráfico"],
       "Select chart to use": ["Selecciona el gráfico a usar"],
-      "Select chart type": ["Seleccionar tipo de visualización"],
+      "Select chart type": ["Seleccionar tipo de gráfico"],
       "Select charts": ["Seleccionar gráficos"],
       "Select color scheme": ["Selecciona el esquema de color"],
       "Select column": ["Seleccionar columna"],
@@ -5152,7 +5146,7 @@
       "Select current page": ["Seleccionar página actual"],
       "Select dashboard": ["Selecciona un panel de control"],
       "Select dashboard to use": ["Selecciona el panel de control a utilizar"],
-      "Select dashboards": ["Seleccionar panales de control"],
+      "Select dashboards": ["Seleccionar paneles de control"],
       "Select database": ["Seleccionar base de datos"],
       "Select database or type to search databases": [
         "Selecciona la base de datos o introduce el nombre para buscar bases de datos"
@@ -5546,7 +5540,7 @@
       "Source Color": ["Color de origen"],
       "Source SQL": ["Fuente SQL"],
       "Source category": ["Categoría de fuente"],
-      "Sparkline": ["Minigráfica"],
+      "Sparkline": ["Minigráfico"],
       "Spatial": ["Espacial"],
       "Specific Date/Time": ["Fecha/Hora Específica"],
       "Specify name to CREATE TABLE AS schema in: public": [
@@ -6212,7 +6206,7 @@
         "El intervalo de tiempo para la visualización. Todos los tiempos relativos, como por ejemplo «Último mes», «Últimos 7 días», «ahora», etc., se evalúan en el servidor utilizando la hora local del servidor (sin zona horaria). Toda la información de herramientas y las horas/fechas de los marcadores de posición se expresan en UTC (sin zona horaria). Las marcas de tiempo las evalúa la base de datos utilizando la zona horaria local del motor. Recuerda que se puede establecer explícitamente la zona horaria según el formato ISO 8601 si se especifica la hora de inicio o la de finalización."
       ],
       "The time unit for each block. Should be a smaller unit than domain_granularity. Should be larger or equal to Time Grain": [
-        "La unidad de tiempo para cada bloque. Debe ser una unidad más pequeña que domain_granularity. Debe ser mayor o igual que el intervalo de tiempo."
+        "La unidad de tiempo para cada bloque. Debe ser una unidad más pequeña que domain_granularity. Debe ser mayor o igual que la granularidad temporal."
       ],
       "The time unit used for the grouping of blocks": [
         "La unidad de tiempo utilizada para la agrupación de bloques"
@@ -6434,7 +6428,7 @@
         "Ha habido un problema al recuperar tu gráfico: %s"
       ],
       "There was an issue fetching your dashboards: %s": [
-        "Hubo un problema al obtener tus dashboards: %s"
+        "Se ha producido un problema al obtener tus paneles de control: %s"
       ],
       "There was an issue fetching your recent activity: %s": [
         "Hubo un error al obtener tu actividad reciente: %s"
@@ -7209,7 +7203,6 @@
       "Want to add a new database?": [
         "¿Quieres añadir una nueva base de datos?"
       ],
-      "Warehouse": ["Warehouse"],
       "Warning": ["Advertencia"],
       "Warning!": ["¡Cuidado!"],
       "Warning! Changing the dataset may break the chart if the metadata does not exist.": [
@@ -7690,17 +7683,17 @@
       "Zoom": ["«Zoom»"],
       "Zoom level": ["Nivel de «zoom»"],
       "Zoom level of the map": ["Nivel de «zoom» del mapa"],
-      "[ untitled dashboard ]": ["[ untitled dashboard ]"],
+      "[ untitled dashboard ]": ["[ panel de control sin título ]"],
       "[Longitude] and [Latitude] columns must be present in [Group By]": [
         "Las columnas [Longitude] y [Latitude] deben estar presentes en [Group By]"
       ],
       "[Longitude] and [Latitude] must be set": [
         "Se deben establecer la [Longitude] y la [Latitude]"
       ],
-      "[Missing Dataset]": ["[Missing Dataset]"],
-      "[Untitled]": ["[Untitled]"],
+      "[Missing Dataset]": ["[Conjunto de datos no encontrado]"],
+      "[Untitled]": ["[Sin título]"],
       "[asc]": ["[asc]"],
-      "[dashboard name]": ["[dashboard name]"],
+      "[dashboard name]": ["[nombre del panel de control]"],
       "[desc]": ["[desc]"],
       "[optional] this secondary metric is used to define the color as a ratio against the primary metric. When omitted, the color is categorical and based on labels": [
         "[optional] esta métrica secundaria se utiliza para definir el color como una relación con la métrica principal. Cuando se omite, el color es categórico y se basa en etiquetas."
@@ -7879,10 +7872,10 @@
       "is expected to be an integer": ["se espera que sea un número entero"],
       "is false": ["es falso"],
       "is linked to %s charts that appear on %s dashboards and users have %s SQL Lab tabs using this database open. Are you sure you want to continue? Deleting the database will break those objects.": [
-        "La base de datos %s está vinculada a %s gráficos que aparecen en %s dashboards. ¿Estás seguro de que quieres continuar? Eliminar la base de datos dejará inutilizables esos objetos."
+        "está vinculada a %s gráficos que aparecen en %s paneles de control y los usuarios tienen %s pestañas de SQL Lab abiertas que utilizan esta base de datos. ¿Seguro que quieres continuar? Eliminar la base de datos dejará inutilizables esos objetos."
       ],
       "is linked to %s charts that appear on %s dashboards. Are you sure you want to continue? Deleting the dataset will break those objects.": [
-        "esta linkeado a %s gráficos que aparecen en %s tableros. ¿Está segurode que desea continuar? Eliminar el conjunto de datos romperá esos objetos."
+        "está vinculado a %s gráficos que aparecen en %s paneles de control. ¿Seguro que quieres continuar? Eliminar el conjunto de datos dejará inutilizables esos objetos."
       ],
       "is not": ["no es"],
       "is not null": ["no es nulo"],
@@ -7947,7 +7940,6 @@
       "permalink state not found": [
         "no se ha encontrado el estado del enlace permanente"
       ],
-      "pivoted_xlsx": ["pivoted_xlsx"],
       "pixels": ["píxeles"],
       "previous calendar month": ["mes anterior"],
       "previous calendar quarter": ["trimestre anterior"],
@@ -7991,7 +7983,6 @@
       "temporal type icon": ["icono de tipo temporal"],
       "textarea": ["textarea"],
       "theme": ["tema"],
-      "to": ["a"],
       "top": ["arriba"],
       "undo": ["deshacer"],
       "unknown type icon": ["icono de tipo desconocido"],

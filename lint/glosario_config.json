@@ -1,0 +1,6 @@
+{
+  "_comentario": "solo_exacto: términos ambiguos que solo se exigen cuando el msgid es exactamente el término. ignorar: filas del glosario sin equivalente en cadenas. alias_aceptados: formas cortas válidas además de la del glosario.",
+  "solo_exacto": ["or", "OR", "AND", "Group", "Tab", "Role", "Layout", "Owner", "Folder", "Extension", "Slider", "Theme", "tooltip"],
+  "ignorar": ["Registration (user)"],
+  "alias_aceptados": {"Dashboard": ["panel"]}
+}
