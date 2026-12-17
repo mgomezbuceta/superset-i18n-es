@@ -46,6 +46,7 @@ ctrl
 cuartiles
 cumsum
 deck
+deckgl
 desagrupar
 desc
 deseleccionar
@@ -186,6 +187,7 @@ user
 value
 var
 viewer
+warehouse
 warning
 widgets
 width
