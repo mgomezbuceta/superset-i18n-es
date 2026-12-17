@@ -5,4 +5,5 @@
 BABEL_DEFAULT_LOCALE = "es"
 LANGUAGES = {
     "es": {"flag": "es", "name": "Español"},
+    "en": {"flag": "us", "name": "English"},
 }

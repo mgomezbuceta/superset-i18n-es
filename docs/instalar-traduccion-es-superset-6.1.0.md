@@ -9,7 +9,7 @@ Guía para aplicar el catálogo `es` de este repositorio (`superset-i18n-es`) a 
 | Instalación `pip` + `systemd` + `gunicorn` | Probado en una instancia real de 6.1.0 (interfaz, SQL Lab, rol Public) |
 | Docker Compose sobre `apache/superset:6.1.0` | **No probado en un contenedor real.** Verificado en el código de 6.1.0 y con `docker compose config` |
 
-Antes de usarlo en producción, pruébalo en una instancia de desarrollo y revisa la traducción con un hablante nativo: la ha traducido y revisado un modelo. Quedan 9 entradas marcadas como `fuzzy` (ver `review/dudosas.json`); no se compilan, así que esas 9 cadenas se muestran en inglés.
+Antes de usarlo en producción, pruébalo en una instancia de desarrollo y revisa la traducción con un hablante nativo: la ha traducido y revisado un modelo. No quedan entradas `fuzzy` ni sin traducir. Las entradas `fuzzy` que aparezcan en el futuro no se compilan y se muestran en inglés.
 
 ## Contenido del repositorio que se necesita
 
@@ -54,7 +54,7 @@ cp dist/6.1.0/es/LC_MESSAGES/messages.json dist/6.1.0/es/LC_MESSAGES/messages.mo
 cp versiones/6.1.0/es/LC_MESSAGES/messages.po "$T"/
 ```
 
-Comprueba que los tamaños coinciden con los del repositorio (en la compilación actual: `messages.json` 455 436 B y `messages.mo` 437 936 B).
+Comprueba que los tamaños coinciden con los del repositorio (en la compilación actual: `messages.json` 455 726 B y `messages.mo` 438 244 B).
 
 ### 4. Configuración
 
@@ -123,6 +123,8 @@ export SUPERSET_I18N_ES_DIR=/ruta/absoluta/a/superset-i18n-es
 docker compose -f docker-compose.yml -f compose.override.yml config   # revisar el resultado
 docker compose -f docker-compose.yml -f compose.override.yml up -d --force-recreate
 ```
+
+Para fijar la imagen, el ciclo de vida del despliegue y las actualizaciones futuras, ver [`docker-imagen-oficial-y-actualizaciones.md`](docker-imagen-oficial-y-actualizaciones.md).
 
 ### Limitación con la imagen oficial
 
