@@ -1,5 +1,13 @@
 # Registro de cambios de la traducción al castellano
 
+## Cadenas `fuzzy` restantes y guía de Docker — 2026-12-17
+- Traducidas las 9 cadenas `fuzzy` que quedaban (`Blanks`, `Deckgl`, `Dttm`, `Last queried at`, `Pivot Mode`,
+  `Pivots`, `Warehouse`, `pivoted_xlsx`, `to`) con las propuestas validadas por el mantenedor. Estado final de
+  6.1.0: 4 597 firmes, 0 `fuzzy`, 0 sin traducir. `dist/` regenerado.
+- Nueva guía `docs/docker-imagen-oficial-y-actualizaciones.md`: Docker con la imagen oficial fijada a 6.1.0 y
+  procedimiento de actualizaciones (correcciones y nuevas versiones de Superset).
+- `compose/superset_config_i18n.py` declara también `en` en `LANGUAGES`, igual que la guía.
+
 ## Revisión automática — 2026-12-17
 Sobre el catálogo de 6.1.0:
 - Nuevas capas automáticas (`scripts/revisar.py`): estructura, glosario, restos en inglés y ortografía (Hunspell).

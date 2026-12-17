@@ -10,13 +10,13 @@ Catálogo `es` de 6.1.0, partiendo del de upstream (4 597 entradas, 3 883 traduc
 
 | Resultado | Entradas |
 | --- | --- |
-| Traducciones firmes | 4 588 |
-| `fuzzy` (dudosas; no se compilan y salen en inglés) | 9 |
+| Traducciones firmes | 4 597 |
+| `fuzzy` (dudosas; no se compilan y salen en inglés) | 0 |
 | Sin traducir | 0 |
 
 Además se han corregido 12 traducciones erróneas de upstream (placeholders, espacios al borde y dos textos de error). El detalle está en [`CHANGELOG.md`](CHANGELOG.md).
 
-> **Aviso de calidad:** las 714 cadenas nuevas o `fuzzy` las ha traducido y revisado un modelo de lenguaje, no un hablante nativo. La [revisión automática](#revisión-automática) detecta con fiabilidad medida los errores formales, de glosario, de ortografía y de texto sin traducir, pero **no** los errores de sentido ni de naturalidad. Las correcciones son bienvenidas (ver [Contribuir](#contribuir)).
+> **Aviso de calidad:** las 714 cadenas nuevas o `fuzzy` de upstream las ha traducido y revisado un modelo de lenguaje, no un hablante nativo. La [revisión automática](#revisión-automática) detecta con fiabilidad medida los errores formales, de glosario, de ortografía y de texto sin traducir, pero **no** los errores de sentido ni de naturalidad. Las correcciones son bienvenidas (ver [Contribuir](#contribuir)).
 
 ## Qué incluye
 
@@ -33,7 +33,7 @@ Además se han corregido 12 traducciones erróneas de upstream (placeholders, es
 
 ## Instalación rápida
 
-La guía completa, con la instalación `pip` + `systemd` y con Docker Compose, está en [`docs/instalar-traduccion-es-superset-6.1.0.md`](docs/instalar-traduccion-es-superset-6.1.0.md).
+La guía completa, con la instalación `pip` + `systemd` y con Docker Compose, está en [`docs/instalar-traduccion-es-superset-6.1.0.md`](docs/instalar-traduccion-es-superset-6.1.0.md). Para Docker con la imagen oficial y el procedimiento de actualizaciones: [`docs/docker-imagen-oficial-y-actualizaciones.md`](docs/docker-imagen-oficial-y-actualizaciones.md).
 
 En resumen:
 
